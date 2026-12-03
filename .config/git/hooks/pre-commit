@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+# If the current repo has a local pre-commit hook, run it
+if [ -x ".git/hooks/pre-commit" ]; then
+    exec .git/hooks/pre-commit "$@"
+fi

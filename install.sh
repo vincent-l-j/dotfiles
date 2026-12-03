@@ -26,6 +26,7 @@ FILES=(
   ".vimrc"
   ".config/starship.toml"
   ".config/git/hooks/commit-msg"
+  ".config/git/hooks/pre-commit"
 )
 
 mkdir -p "$HOME/.config/git/hooks/"
